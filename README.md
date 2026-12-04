@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello there! I'm Felipe 👋  
+# Felipe Sorrentino  
 ### Developer and programming student
 
 </div>
