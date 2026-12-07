@@ -14,6 +14,16 @@ Building backend systems, data-driven applications, and practical AI solutions.
 
 ---
 
+<div align="center">
+
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=Felipssv&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Felipssv&layout=compact&langs_count=7&theme=tokyonight"/>
+
+</div>
+
+---
+
 ## About
 
 I am a software developer and programming student focused on **backend engineering, software architecture, and applied AI**. I build applications with **Java and Spring Boot** and use **Python** for APIs, data processing, machine learning pipelines, and LLM-powered features.
