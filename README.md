@@ -126,3 +126,9 @@ A data-analysis project based on public FINBRA/Siconfi data.
 Deepening my knowledge of **Java and Spring Boot**, backend architecture, **machine learning**, and **LLM-based application engineering**, while continuing to improve software quality and system design.
 
 ---
+
+<p align="center">
+  <img src="https://github.com/Felipssv/Felipssv/blob/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+---
