@@ -80,7 +80,7 @@ An operational analytics application for delivery scenarios, combining predictiv
 - Developed and evaluated supervised models for delivery-delay risk, with attention to data leakage and validation methodology.
 - Integrated a local LLM through Ollama and a controlled set of deterministic tools.
 - Exposed application capabilities through a FastAPI REST API, with PostgreSQL persistence and a Streamlit dashboard.
-- Includes unit, integration, and end-to-end tests; the project README reports 20 passing automated tests.
+- Includes unit, integration, and end-to-end tests; the project README reports 49 passing automated tests.
 
 ### [CineList](https://github.com/Felipssv/watch-cinelist)
 **Full Stack · React · FastAPI · PostgreSQL**
